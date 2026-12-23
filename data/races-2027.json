@@ -1,0 +1,1142 @@
+{
+  "checked_on": "2026-12-23",
+  "races": [
+    {
+      "id": "sitges",
+      "name": "Mitja Marató de Sitges",
+      "city": "Sitges",
+      "province": "Barcelona",
+      "region": "Catalonia",
+      "date": "2027-01-10",
+      "date_status": "organiser",
+      "start_time": "10:00",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://www.zonavipevents.com/mitja-sitges/",
+      "price_url": "https://www.zonavipevents.com/mitja-sitges/",
+      "status": "open",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 23,
+          "until": "2026-12-20"
+        },
+        {
+          "price": 26,
+          "until": "2027-01-06"
+        }
+      ],
+      "registration_closes": "2027-01-06",
+      "notes": [
+        "Price is for runners with their own yellow Championchip. Renting a chip adds €3."
+      ]
+    },
+    {
+      "id": "granollers",
+      "name": "La Mitja de Granollers",
+      "city": "Granollers",
+      "province": "Barcelona",
+      "region": "Catalonia",
+      "date": "2027-01-24",
+      "date_status": "organiser",
+      "start_time": "10:30",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://lamitja.cat/",
+      "price_url": "https://lamitja.cat/",
+      "status": "open",
+      "pricing": "quota",
+      "tiers": [
+        {
+          "price": 40,
+          "until": null,
+          "label": "From bib 7,001. The cheaper tiers are sold out.",
+          "current": true
+        }
+      ],
+      "registration_closes": "2027-01-17",
+      "notes": [
+        "€40 is with your own yellow chip. Other chip options cost €42 or €44.",
+        "Runners without a federation licence pay a €4 day licence on top.",
+        "Closes earlier if it reaches 8,000 runners."
+      ]
+    },
+    {
+      "id": "santa-pola",
+      "name": "Mitja Marató Internacional de Santa Pola",
+      "city": "Santa Pola",
+      "province": "Alicante",
+      "region": "Valencian Community",
+      "date": "2027-01-24",
+      "date_status": "organiser",
+      "start_time": "10:30",
+      "sea": "town",
+      "terrain": null,
+      "url": "https://inscripciones.chiplevante.com/es/evento/mitja-marato-internacional-santa-pola-2027",
+      "price_url": "https://inscripciones.chiplevante.com/es/evento/mitja-marato-internacional-santa-pola-2027",
+      "status": "open",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 33,
+          "until": "2026-12-31"
+        },
+        {
+          "price": 40,
+          "until": "2027-01-18"
+        }
+      ],
+      "registration_closes": "2027-01-18",
+      "notes": [
+        "Management fee not included."
+      ]
+    },
+    {
+      "id": "castello",
+      "name": "Media Maratón de Castelló",
+      "city": "Castelló de la Plana",
+      "province": "Castellón",
+      "region": "Valencian Community",
+      "date": "2027-01-31",
+      "date_status": "organiser",
+      "start_time": "10:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.mediamaratoncastello.com/",
+      "price_url": "https://www.mediamaratoncastello.com/",
+      "status": "open",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 36,
+          "until": "2027-01-10"
+        },
+        {
+          "price": 40,
+          "until": "2027-01-21"
+        }
+      ],
+      "registration_closes": "2027-01-21",
+      "notes": [
+        "Runners without a federation licence pay a €4 day licence on top."
+      ]
+    },
+    {
+      "id": "getafe",
+      "name": "Media Maratón Ciudad de Getafe",
+      "city": "Getafe",
+      "province": "Madrid",
+      "region": "Madrid",
+      "date": "2027-01-31",
+      "date_status": "organiser",
+      "start_time": "10:30",
+      "sea": "no",
+      "terrain": "flat",
+      "url": "https://www.mediadegetafe.com/",
+      "price_url": "https://www.mediadegetafe.com/",
+      "status": "open",
+      "pricing": "date_or_quota",
+      "tiers": [
+        {
+          "price": 34,
+          "until": "2027-01-25",
+          "label": "Bibs 4,501 to 6,000"
+        }
+      ],
+      "registration_closes": "2027-01-25",
+      "notes": [
+        "The waiting list costs €35.",
+        "Management fee not included."
+      ]
+    },
+    {
+      "id": "sant-cugat",
+      "name": "Mitja Marató de Sant Cugat",
+      "city": "Sant Cugat del Vallès",
+      "province": "Barcelona",
+      "region": "Catalonia",
+      "date": "2027-01-31",
+      "date_status": "unconfirmed",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://mitjasantcugat.cat/",
+      "price_url": "https://mitjasantcugat.cat/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "The organiser's page couldn't be read, so the date comes from a third-party calendar."
+      ]
+    },
+    {
+      "id": "torremolinos",
+      "name": "Media Maratón Internacional de Torremolinos",
+      "city": "Torremolinos",
+      "province": "Málaga",
+      "region": "Andalusia",
+      "date": "2027-02-07",
+      "date_status": "organiser",
+      "start_time": "09:30",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://deportes.torremolinos.es/sin-categoria/5694/",
+      "price_url": "https://deportes.torremolinos.es/sin-categoria/5694/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "The €15 launch offer ended on 30 June 2026. The current price isn't on the organiser's page."
+      ]
+    },
+    {
+      "id": "murcia",
+      "name": "Media Maratón de Murcia Costa Cálida",
+      "city": "Murcia",
+      "province": "Murcia",
+      "region": "Region of Murcia",
+      "date": "2027-02-07",
+      "date_status": "organiser",
+      "start_time": "09:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://maratonmurcia.com/reglamento-21k",
+      "price_url": "https://maratonmurcia.com/reglamento-21k",
+      "status": "unknown",
+      "pricing": "quota",
+      "tiers": [
+        {
+          "price": 22,
+          "until": null,
+          "label": "First 750 places"
+        },
+        {
+          "price": 32,
+          "until": null,
+          "label": "Places 751 to 2,000"
+        },
+        {
+          "price": 37,
+          "until": null,
+          "label": "Places 2,001 to 4,000"
+        },
+        {
+          "price": 42,
+          "until": null,
+          "label": "From place 4,001"
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "Places are shared with the marathon."
+      ]
+    },
+    {
+      "id": "barcelona",
+      "name": "Hyundai Mitja Marató Barcelona by Brooks",
+      "city": "Barcelona",
+      "province": "Barcelona",
+      "region": "Catalonia",
+      "date": "2027-02-14",
+      "date_status": "press",
+      "start_time": null,
+      "sea": "town",
+      "terrain": null,
+      "url": "https://www.mitjamarato.barcelona/marketplace/",
+      "price_url": "https://www.mitjamarato.barcelona/marketplace/",
+      "status": "sold_out",
+      "pricing": "fixed",
+      "tiers": [
+        {
+          "price": 50,
+          "until": null
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "Sold out. The organiser runs an official marketplace for transferred bibs.",
+        "Date and price come from Time Out Barcelona."
+      ]
+    },
+    {
+      "id": "don-benito",
+      "name": "Media Maratón Popular Ciudad de Don Benito",
+      "city": "Don Benito",
+      "province": "Badajoz",
+      "region": "Extremadura",
+      "date": "2027-02-14",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.chipserena.es/web-evento/12902-2a-maraton-y-media-maraton-popular-ciudad-de-don-benito",
+      "price_url": "https://www.chipserena.es/web-evento/12902-2a-maraton-y-media-maraton-popular-ciudad-de-don-benito",
+      "status": "open",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 25,
+          "until": "2027-02-04"
+        }
+      ],
+      "registration_closes": "2027-02-04",
+      "notes": []
+    },
+    {
+      "id": "alicante",
+      "name": "Media Maratón Internacional de Alicante",
+      "city": "Alicante",
+      "province": "Alicante",
+      "region": "Valencian Community",
+      "date": "2027-02-21",
+      "date_status": "organiser",
+      "start_time": "09:30",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://mediamaratondealicante.com/",
+      "price_url": "https://inscripciones.runrunsports.com/eventos/31a-meridiano-media-maraton-internacional-10k-aguas-de-alicante-2027",
+      "status": "open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": []
+    },
+    {
+      "id": "cambrils",
+      "name": "Mitja de Cambrils",
+      "city": "Cambrils",
+      "province": "Tarragona",
+      "region": "Catalonia",
+      "date": "2027-02-28",
+      "date_status": "organiser",
+      "start_time": "10:00",
+      "sea": "town",
+      "terrain": "flat",
+      "url": "https://mitjadecambrils.com/es",
+      "price_url": "https://mitjadecambrils.com/es",
+      "status": "sold_out",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 29,
+          "until": "2027-01-31"
+        },
+        {
+          "price": 32,
+          "until": "2027-02-28"
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "Sold out."
+      ]
+    },
+    {
+      "id": "xativa",
+      "name": "Media Maratón de Xàtiva",
+      "city": "Xàtiva",
+      "province": "Valencia",
+      "region": "Valencian Community",
+      "date": "2027-02-28",
+      "date_status": "organiser",
+      "start_time": "10:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://mmxativa.com/reglamento-mitja-marato-de-xativa",
+      "price_url": "https://mmxativa.com/reglamento-mitja-marato-de-xativa",
+      "status": "unknown",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 24,
+          "until": "2027-01-17"
+        },
+        {
+          "price": 27,
+          "until": "2027-02-22"
+        }
+      ],
+      "registration_closes": "2027-02-22",
+      "notes": [
+        "Includes a €1 day licence. Limited to 1,500 bibs."
+      ]
+    },
+    {
+      "id": "terrassa",
+      "name": "Mitja Marató Internacional de Terrassa",
+      "city": "Terrassa",
+      "province": "Barcelona",
+      "region": "Catalonia",
+      "date": "2027-02-28",
+      "date_status": "organiser",
+      "start_time": "09:30",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.mitjaterrassa.org/curses/mitja-marato/informacio-general/",
+      "price_url": "https://www.mitjaterrassa.org/curses/mitja-marato/informacio-general/",
+      "status": "open",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 28,
+          "until": "2026-12-31"
+        },
+        {
+          "price": 30,
+          "until": "2027-02-24"
+        }
+      ],
+      "registration_closes": "2027-02-24",
+      "notes": []
+    },
+    {
+      "id": "malaga",
+      "name": "TotalEnergies Media Maratón de Málaga",
+      "city": "Málaga",
+      "province": "Málaga",
+      "region": "Andalusia",
+      "date": "2027-03-07",
+      "date_status": "organiser",
+      "start_time": "08:15",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://www.mediamaratonmalaga.com/mlg-reglamento",
+      "price_url": "https://www.mediamaratonmalaga.com/mlg-reglamento",
+      "status": "unknown",
+      "pricing": "date_or_quota",
+      "tiers": [
+        {
+          "price": 45,
+          "until": "2027-01-19",
+          "label": "Up to 12,000 entries"
+        },
+        {
+          "price": 50,
+          "until": "2027-03-01",
+          "label": "Up to 14,000 entries"
+        }
+      ],
+      "registration_closes": "2027-03-01",
+      "notes": [
+        "Runners without a federation licence pay a €4 day licence on top.",
+        "If bibs are left, they cost €70 at the race expo."
+      ]
+    },
+    {
+      "id": "salamanca",
+      "name": "Media Maratón Ciudad de Salamanca",
+      "city": "Salamanca",
+      "province": "Salamanca",
+      "region": "Castile and León",
+      "date": "2027-03-07",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.mediamaratonsalamanca.es/",
+      "price_url": "https://www.mediamaratonsalamanca.es/",
+      "status": "not_open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "Registration opens on 7 January 2027 at 10:00."
+      ]
+    },
+    {
+      "id": "zaragoza",
+      "name": "Media Maratón de Zaragoza",
+      "city": "Zaragoza",
+      "province": "Zaragoza",
+      "region": "Aragon",
+      "date": "2027-03-14",
+      "date_status": "organiser",
+      "start_time": "09:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.mediamaratonzaragoza.com/",
+      "price_url": "https://www.mediamaratonzaragoza.com/",
+      "status": "open",
+      "pricing": "quota",
+      "tiers": [
+        {
+          "price": 31,
+          "until": null,
+          "label": "Last tier, bibs 5,001 to 6,000",
+          "current": true
+        }
+      ],
+      "registration_closes": "2027-03-11",
+      "notes": [
+        "A 5% management fee is added."
+      ]
+    },
+    {
+      "id": "lucena",
+      "name": "Media Maratón Ciudad de Lucena",
+      "city": "Lucena",
+      "province": "Córdoba",
+      "region": "Andalusia",
+      "date": "2027-03-14",
+      "date_status": "organiser",
+      "start_time": "09:30",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://mediamaratonlucena.com/",
+      "price_url": "https://mediamaratonlucena.com/",
+      "status": "unknown",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 10,
+          "until": "2027-01-24"
+        },
+        {
+          "price": 14,
+          "until": "2027-03-04"
+        }
+      ],
+      "registration_closes": "2027-03-04",
+      "notes": [
+        "Limited to 1,700 runners including the 10K."
+      ]
+    },
+    {
+      "id": "azkoitia-azpeitia",
+      "name": "Media Maratón Azkoitia-Azpeitia",
+      "city": "Azkoitia and Azpeitia",
+      "province": "Gipuzkoa",
+      "region": "Basque Country",
+      "date": "2027-03-20",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.lasterketak.eus/es/la-34a-media-maraton-internacional-azkoitiazpeitia-memorial-diego-garcia-ya-tiene-fecha-20-de-marzo-de-2027/",
+      "price_url": "https://www.lasterketak.eus/es/la-34a-media-maraton-internacional-azkoitiazpeitia-memorial-diego-garcia-ya-tiene-fecha-20-de-marzo-de-2027/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "Limited to 1,300 half marathon runners."
+      ]
+    },
+    {
+      "id": "segovia",
+      "name": "Media Maratón Cajaviva Segovia",
+      "city": "Segovia",
+      "province": "Segovia",
+      "region": "Castile and León",
+      "date": "2027-03-20",
+      "date_status": "organiser",
+      "start_time": "17:30",
+      "sea": "no",
+      "terrain": "hilly",
+      "url": "https://www.mediamaratoncajavivasegovia.com/",
+      "price_url": "https://www.mediamaratoncajavivasegovia.com/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "About 290 m of climbing."
+      ]
+    },
+    {
+      "id": "ibiza",
+      "name": "Ibiza Media Maratón",
+      "city": "Ibiza",
+      "province": "Balearic Islands",
+      "region": "Balearic Islands",
+      "date": "2027-04-03",
+      "date_status": "unconfirmed",
+      "start_time": null,
+      "sea": "town",
+      "terrain": null,
+      "url": "https://ibizamediamaraton.com/21kms/",
+      "price_url": "https://ibizamediamaraton.com/21kms/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "The organiser's page couldn't be read, so the date comes from a third-party calendar."
+      ]
+    },
+    {
+      "id": "madrid-medio",
+      "name": "Movistar Madrid Medio Maratón",
+      "city": "Madrid",
+      "province": "Madrid",
+      "region": "Madrid",
+      "date": "2027-04-04",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.mediomaratonmadrid.es/web-evento/13064-movistar-madrid-medio-maraton-2027",
+      "price_url": "https://www.mediomaratonmadrid.es/web-evento/13064-movistar-madrid-medio-maraton-2027",
+      "status": "unknown",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 80,
+          "until": "2027-02-15"
+        },
+        {
+          "price": 95,
+          "until": "2027-03-21"
+        }
+      ],
+      "registration_closes": "2027-03-21",
+      "notes": [
+        "Runners without a federation licence pay a €4 day licence on top."
+      ]
+    },
+    {
+      "id": "leon",
+      "name": "Media Maratón de León",
+      "city": "León",
+      "province": "León",
+      "region": "Castile and León",
+      "date": "2027-04-04",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.lamediadeleon.com/",
+      "price_url": "https://www.lamediadeleon.com/",
+      "status": "open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": "2027-03-30",
+      "notes": [
+        "Limited to 3,500 runners."
+      ]
+    },
+    {
+      "id": "donostia-media",
+      "name": "Media Maratón de San Sebastián (Media Donosti)",
+      "city": "Donostia / San Sebastián",
+      "province": "Gipuzkoa",
+      "region": "Basque Country",
+      "date": "2027-04-04",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "town",
+      "terrain": null,
+      "url": "https://www.mediadonosti.com/",
+      "price_url": "https://www.mediadonosti.com/",
+      "status": "unknown",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 31,
+          "until": "2026-12-31"
+        },
+        {
+          "price": 34,
+          "until": "2027-03-14"
+        }
+      ],
+      "registration_closes": "2027-03-14",
+      "notes": [
+        "The organiser's page shows both 9:30 and 10:00 as the start."
+      ]
+    },
+    {
+      "id": "elche",
+      "name": "Media Maratón de Elche",
+      "city": "Elche",
+      "province": "Alicante",
+      "region": "Valencian Community",
+      "date": "2027-04-11",
+      "date_status": "organiser",
+      "start_time": "09:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://mediaelche.es/",
+      "price_url": "https://inscripciones.chiplevante.com/es/evento/2027mediaelche/inscripcion/formulario",
+      "status": "unknown",
+      "pricing": "unlabelled",
+      "tiers": [
+        {
+          "price": 32,
+          "until": null
+        },
+        {
+          "price": 35,
+          "until": null
+        },
+        {
+          "price": 38,
+          "until": null
+        }
+      ],
+      "registration_closes": "2027-03-28",
+      "notes": [
+        "The organiser lists three prices without saying when each one applies."
+      ]
+    },
+    {
+      "id": "vig-bay",
+      "name": "Media Maratón Gran Bahía Vig-Bay",
+      "city": "Vigo to Baiona",
+      "province": "Pontevedra",
+      "region": "Galicia",
+      "date": "2027-04-11",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "route",
+      "terrain": null,
+      "url": "https://vig-bay.com/",
+      "price_url": "https://vig-bay.com/inscripcion/",
+      "status": "open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": []
+    },
+    {
+      "id": "chiclana",
+      "name": "Media Maratón Ciudad de Chiclana",
+      "city": "Chiclana de la Frontera",
+      "province": "Cádiz",
+      "region": "Andalusia",
+      "date": "2027-04-11",
+      "date_status": "organiser",
+      "start_time": "09:00",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://mediamaratonciudaddechiclana.com/",
+      "price_url": "https://gesconchip.es/app/prueba/informacion/iv-media-maratn-ciudad-de-chiclana",
+      "status": "open",
+      "pricing": "date_or_quota",
+      "tiers": [
+        {
+          "price": 22,
+          "until": "2026-12-31",
+          "label": "Up to 1,150 entries"
+        },
+        {
+          "price": 24,
+          "until": "2027-03-01",
+          "label": "Up to 1,400 entries"
+        },
+        {
+          "price": 26,
+          "until": null,
+          "label": "Until registration closes"
+        }
+      ],
+      "registration_closes": null,
+      "notes": []
+    },
+    {
+      "id": "magaluf",
+      "name": "Half Marathon Magaluf",
+      "city": "Magaluf (Calvià)",
+      "province": "Balearic Islands",
+      "region": "Balearic Islands",
+      "date": "2027-04-17",
+      "date_status": "organiser",
+      "start_time": "18:00",
+      "sea": "town",
+      "terrain": null,
+      "url": "https://halfmarathonmagaluf.com/",
+      "price_url": "https://www.elitechip.net/es/competiciones/halfmarathonmagaluf27",
+      "status": "open",
+      "pricing": "quota",
+      "tiers": [
+        {
+          "price": 30,
+          "until": null,
+          "label": "Tier 1"
+        },
+        {
+          "price": 35,
+          "until": null,
+          "label": "Tier 2"
+        },
+        {
+          "price": 40,
+          "until": null,
+          "label": "Tier 3"
+        },
+        {
+          "price": 45,
+          "until": null,
+          "label": "Tier 4"
+        }
+      ],
+      "registration_closes": "2027-04-16",
+      "notes": []
+    },
+    {
+      "id": "empuries",
+      "name": "Mitja Marató d'Empúries",
+      "city": "L'Escala",
+      "province": "Girona",
+      "region": "Catalonia",
+      "date": "2027-04-18",
+      "date_status": "organiser",
+      "start_time": "08:30",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://esportslescala.cat/marato-dempuries/",
+      "price_url": "https://esportslescala.cat/marato-dempuries/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "The organiser's page gives two different prices (€19 plus €1 for charity, and €29), so none is recorded."
+      ]
+    },
+    {
+      "id": "almeria",
+      "name": "Medio Maratón Ciudad de Almería",
+      "city": "Almería",
+      "province": "Almería",
+      "region": "Andalusia",
+      "date": "2027-04-18",
+      "date_status": "organiser",
+      "start_time": "08:30",
+      "sea": "town",
+      "terrain": null,
+      "url": "https://mediomaratonalmeria.com/",
+      "price_url": "https://mediomaratonalmeria.com/",
+      "status": "unknown",
+      "pricing": "from",
+      "tiers": [
+        {
+          "price": 23,
+          "until": null,
+          "label": "Tier 1. Later tiers aren't published on the page."
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "The route is under review."
+      ]
+    },
+    {
+      "id": "rock-n-roll-madrid",
+      "name": "Zurich Rock 'n' Roll Madrid (half)",
+      "city": "Madrid",
+      "province": "Madrid",
+      "region": "Madrid",
+      "date": "2027-04-25",
+      "date_status": "organiser",
+      "start_time": "08:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://rocknrollmadridrun.com/informacion-general/",
+      "price_url": "https://www.rockthesport.com/es/evento/zurich-rock-n-roll-running-series-madrid-2027",
+      "status": "unknown",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 100,
+          "until": "2027-04-10"
+        }
+      ],
+      "registration_closes": "2027-04-10",
+      "notes": [
+        "Platform fee not included."
+      ]
+    },
+    {
+      "id": "santander",
+      "name": "Media Maratón Ciudad de Santander",
+      "city": "Santander",
+      "province": "Cantabria",
+      "region": "Cantabria",
+      "date": "2027-05-02",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "route",
+      "terrain": null,
+      "url": "https://mediamaratonsantander.com/",
+      "price_url": "https://mediamaratonsantander.com/precios/",
+      "status": "not_open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "Registration opens soon. The price page (€20 to €30) seems to be last year's."
+      ]
+    },
+    {
+      "id": "pamplona",
+      "name": "Media Maratón de Pamplona",
+      "city": "Pamplona",
+      "province": "Navarre",
+      "region": "Navarre",
+      "date": "2027-05-09",
+      "date_status": "organiser",
+      "start_time": "09:30",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://mediamaratonpamplona.com/",
+      "price_url": "https://mediamaratonpamplona.com/",
+      "status": "unknown",
+      "pricing": "date",
+      "tiers": [
+        {
+          "price": 20,
+          "until": "2027-03-26"
+        },
+        {
+          "price": 22,
+          "until": "2027-04-26"
+        },
+        {
+          "price": 25,
+          "until": "2027-05-07"
+        }
+      ],
+      "registration_closes": "2027-05-07",
+      "notes": []
+    },
+    {
+      "id": "formentera",
+      "name": "Mitja Marató Illa de Formentera",
+      "city": "Formentera",
+      "province": "Balearic Islands",
+      "region": "Balearic Islands",
+      "date": "2027-05-15",
+      "date_status": "organiser",
+      "start_time": "18:00",
+      "sea": "town",
+      "terrain": null,
+      "url": "https://marato-formentera.com/",
+      "price_url": "https://www.elitechip.net/es/competiciones/xviii-mitja-marato-illa-de-formentera-2027",
+      "status": "lottery",
+      "pricing": "fixed",
+      "tiers": [
+        {
+          "price": 53,
+          "until": null
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "Most places went by lottery. You need a code to register.",
+        "€50 with your own yellow chip."
+      ]
+    },
+    {
+      "id": "vitoria-martin-fiz",
+      "name": "Maratón Martín Fiz (half)",
+      "city": "Vitoria-Gasteiz",
+      "province": "Álava",
+      "region": "Basque Country",
+      "date": "2027-05-16",
+      "date_status": "organiser",
+      "start_time": "08:30",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.maratonmartinfiz.com/",
+      "price_url": "https://www.maratonmartinfiz.com/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "The start time shown is for the event as a whole."
+      ]
+    },
+    {
+      "id": "valladolid",
+      "name": "Media Maratón Ciudad de Valladolid",
+      "city": "Valladolid",
+      "province": "Valladolid",
+      "region": "Castile and León",
+      "date": "2027-09-26",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": "flat",
+      "url": "https://www.mediamaratonvalladolid.com/",
+      "price_url": "https://www.mediamaratonvalladolid.com/la-carrera/inscripciones/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": [
+        "2027 prices aren't out yet. In 2026 it cost €20, then €25 from September."
+      ]
+    },
+    {
+      "id": "san-sebastian-rural-kutxa",
+      "name": "Medio Maratón San Sebastián Rural Kutxa",
+      "city": "Donostia / San Sebastián",
+      "province": "Gipuzkoa",
+      "region": "Basque Country",
+      "date": "2027-10-03",
+      "date_status": "organiser",
+      "start_time": "09:30",
+      "sea": "town",
+      "terrain": "flat",
+      "url": "https://mediomaratonsansebastianruralkutxa.com/es",
+      "price_url": "https://mediomaratonsansebastianruralkutxa.com/es",
+      "status": "open",
+      "pricing": "quota",
+      "tiers": [
+        {
+          "price": 32.5,
+          "until": null,
+          "label": "Up to bib 500"
+        },
+        {
+          "price": 34.5,
+          "until": null,
+          "label": "Bibs 501 to 1,000"
+        },
+        {
+          "price": 36.5,
+          "until": null,
+          "label": "Bibs 1,001 to 2,000"
+        },
+        {
+          "price": 39.5,
+          "until": null,
+          "label": "Bibs 2,001 to 3,000"
+        },
+        {
+          "price": 42.5,
+          "until": null,
+          "label": "Bibs 3,001 to 6,000"
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "The 2026 race sold out months early."
+      ]
+    },
+    {
+      "id": "estepona",
+      "name": "Media Maratón de Estepona",
+      "city": "Estepona",
+      "province": "Málaga",
+      "region": "Andalusia",
+      "date": "2027-10-10",
+      "date_status": "organiser",
+      "start_time": "08:30",
+      "sea": "town",
+      "terrain": null,
+      "url": "https://www.maratoncostadelsol.com/est-reglamento-media-maraton",
+      "price_url": "https://www.maratoncostadelsol.com/est-reglamento-media-maraton",
+      "status": "open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": "2027-10-04",
+      "notes": [
+        "Limited to 2,000 bibs shared with the marathon."
+      ]
+    },
+    {
+      "id": "bilbao-night",
+      "name": "Media Maratón Nocturna de Bilbao",
+      "city": "Bilbao",
+      "province": "Bizkaia",
+      "region": "Basque Country",
+      "date": "2027-10-16",
+      "date_status": "organiser",
+      "start_time": "19:00",
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.bilbaonightrun.com/",
+      "price_url": "https://www.bilbaonightrun.com/inscripcion",
+      "status": "open",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": "2027-09-15",
+      "notes": []
+    },
+    {
+      "id": "palma",
+      "name": "TUI Palma Marathon Mallorca (half)",
+      "city": "Palma",
+      "province": "Balearic Islands",
+      "region": "Balearic Islands",
+      "date": "2027-10-17",
+      "date_status": "organiser",
+      "start_time": "08:05",
+      "sea": "route",
+      "terrain": null,
+      "url": "https://www.palmademallorcamarathon.com/espa%C3%B1ol/informaci%C3%B3n-de-la-carrera/reglamento",
+      "price_url": "https://www.palmademallorcamarathon.com/espa%C3%B1ol/inscripcion/precios",
+      "status": "unknown",
+      "pricing": "quota",
+      "tiers": [
+        {
+          "price": 55,
+          "until": null,
+          "label": "First 150 runners"
+        },
+        {
+          "price": 65,
+          "until": null,
+          "label": "Runners 151 to 650"
+        },
+        {
+          "price": 75,
+          "until": null,
+          "label": "Runners 651 to 1,650"
+        },
+        {
+          "price": 85,
+          "until": null,
+          "label": "From runner 1,651"
+        }
+      ],
+      "registration_closes": null,
+      "notes": [
+        "A 5% fee is added."
+      ]
+    },
+    {
+      "id": "valencia",
+      "name": "Medio Maratón Valencia Trinidad Alfonso",
+      "city": "Valencia",
+      "province": "Valencia",
+      "region": "Valencian Community",
+      "date": "2027-10-24",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "town",
+      "terrain": null,
+      "url": "https://www.valenciaciudaddelrunning.com/medio/presentacion-medio-maraton/",
+      "price_url": "https://www.valenciaciudaddelrunning.com/medio/presentacion-medio-maraton/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": []
+    },
+    {
+      "id": "sevilla",
+      "name": "Medio Maratón de Sevilla",
+      "city": "Seville",
+      "province": "Seville",
+      "region": "Andalusia",
+      "date": "2027-11-28",
+      "date_status": "organiser",
+      "start_time": null,
+      "sea": "no",
+      "terrain": null,
+      "url": "https://www.mediomaratondesevilla.es/",
+      "price_url": "https://www.mediomaratondesevilla.es/",
+      "status": "unknown",
+      "pricing": "none",
+      "tiers": [],
+      "registration_closes": null,
+      "notes": []
+    }
+  ]
+}

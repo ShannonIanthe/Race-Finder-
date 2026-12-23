@@ -1,0 +1,25 @@
+{
+  "name": "race-finder",
+  "version": "1.0.0",
+  "description": "MCP server: find a 2027 half marathon in Spain by date, place and budget, check the price, and put the price deadline in your calendar.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": { "race-finder": "dist/server.js" },
+  "scripts": {
+    "build": "tsc -p .",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test \"test/*.test.mjs\""
+  },
+  "engines": { "node": ">=20.18.1" },
+  "keywords": ["mcp", "claude", "model-context-protocol", "running", "half-marathon", "spain"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "cheerio": "^1.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}
